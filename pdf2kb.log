@@ -1,0 +1,163 @@
+2025-12-14 10:19:21,837 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:19:21,956 - INFO - MinerU 开始解析 5 个本地 PDF
+2025-12-14 10:19:21,956 - INFO - Requesting batch upload URLs for 5 files
+2025-12-14 10:19:22,071 - INFO - Batch ID: 7afd74a0-068e-4b41-94b1-0ac4b76e4a57, received 5 upload URLs
+2025-12-14 10:19:22,071 - INFO - Uploading file 1/5: files/kb_store/PDFs/CPC48.8.2024.pdf
+2025-12-14 10:19:22,240 - INFO - Successfully uploaded files/kb_store/PDFs/CPC48.8.2024.pdf
+2025-12-14 10:19:22,241 - INFO - Uploading file 2/5: files/kb_store/PDFs/EPJC2023.83.973.pdf
+2025-12-14 10:19:22,384 - INFO - Successfully uploaded files/kb_store/PDFs/EPJC2023.83.973.pdf
+2025-12-14 10:19:22,384 - INFO - Uploading file 3/5: files/kb_store/PDFs/PhysRevD.105.073007.pdf
+2025-12-14 10:19:22,519 - INFO - Successfully uploaded files/kb_store/PDFs/PhysRevD.105.073007.pdf
+2025-12-14 10:19:22,519 - INFO - Uploading file 4/5: files/kb_store/PDFs/PhysRevD.107.033004.pdf
+2025-12-14 10:19:22,658 - INFO - Successfully uploaded files/kb_store/PDFs/PhysRevD.107.033004.pdf
+2025-12-14 10:19:22,658 - INFO - Uploading file 5/5: files/kb_store/PDFs/PhysRevD.107.033008.pdf
+2025-12-14 10:19:22,831 - INFO - Successfully uploaded files/kb_store/PDFs/PhysRevD.107.033008.pdf
+2025-12-14 10:19:22,831 - INFO - Getting batch results for batch_id: 7afd74a0-068e-4b41-94b1-0ac4b76e4a57
+2025-12-14 10:19:22,952 - INFO - Batch 7afd74a0-068e-4b41-94b1-0ac4b76e4a57 status: None
+2025-12-14 10:19:22,952 - DEBUG - Batch data: {'batch_id': '7afd74a0-068e-4b41-94b1-0ac4b76e4a57', 'extract_result': [{'data_id': 'CPC48.8.2024', 'file_name': 'CPC48.8.2024.pdf', 'state': 'waiting-file', 'err_msg': ''}, {'data_id': 'EPJC2023.83.973', 'file_name': 'EPJC2023.83.973.pdf', 'state': 'waiting-file', 'err_msg': ''}, {'data_id': 'PhysRevD.105.073007', 'file_name': 'PhysRevD.105.073007.pdf', 'state': 'waiting-file', 'err_msg': ''}, {'data_id': 'PhysRevD.107.033004', 'file_name': 'PhysRevD.107.033004.pdf', 'state': 'waiting-file', 'err_msg': ''}, {'data_id': 'PhysRevD.107.033008', 'file_name': 'PhysRevD.107.033008.pdf', 'state': 'waiting-file', 'err_msg': ''}]}
+2025-12-14 10:19:27,958 - INFO - Getting batch results for batch_id: 7afd74a0-068e-4b41-94b1-0ac4b76e4a57
+2025-12-14 10:19:28,081 - INFO - Batch 7afd74a0-068e-4b41-94b1-0ac4b76e4a57 status: None
+2025-12-14 10:19:28,081 - DEBUG - Batch data: {'batch_id': '7afd74a0-068e-4b41-94b1-0ac4b76e4a57', 'extract_result': [{'data_id': 'CPC48.8.2024', 'file_name': 'CPC48.8.2024.pdf', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/80a66bae-3e43-436e-b608-a080771ff960.zip'}, {'data_id': 'EPJC2023.83.973', 'file_name': 'EPJC2023.83.973.pdf', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/836ade5f-7b99-41ef-8371-ca509446c793.zip'}, {'data_id': 'PhysRevD.105.073007', 'file_name': 'PhysRevD.105.073007.pdf', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/45cd77ff-d76b-4228-a7d9-a203ac7b80e9.zip'}, {'data_id': 'PhysRevD.107.033004', 'file_name': 'PhysRevD.107.033004.pdf', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/7853db57-1258-489b-a7ee-6865ad8c3e70.zip'}, {'data_id': 'PhysRevD.107.033008', 'file_name': 'PhysRevD.107.033008.pdf', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/27959b21-f3ff-4080-a0c1-43e498999639.zip'}]}
+2025-12-14 10:19:28,084 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/80a66bae-3e43-436e-b608-a080771ff960.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmpnelyhywz/result.zip
+2025-12-14 10:19:28,631 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/CPC48.8.2024_20251214101928/full.md from MinerU results
+2025-12-14 10:19:28,632 - INFO - Batch processing complete for CPC48.8.2024.pdf. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/CPC48.8.2024_20251214101928/full.md
+2025-12-14 10:19:28,633 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/836ade5f-7b99-41ef-8371-ca509446c793.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmp1v9sblxu/result.zip
+2025-12-14 10:19:28,940 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/EPJC2023.83.973_20251214101928/full.md from MinerU results
+2025-12-14 10:19:28,941 - INFO - Batch processing complete for EPJC2023.83.973.pdf. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/EPJC2023.83.973_20251214101928/full.md
+2025-12-14 10:19:28,941 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/45cd77ff-d76b-4228-a7d9-a203ac7b80e9.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmp76rjhqfr/result.zip
+2025-12-14 10:19:29,183 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/PhysRevD.105.073007_20251214101928/full.md from MinerU results
+2025-12-14 10:19:29,183 - INFO - Batch processing complete for PhysRevD.105.073007.pdf. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/PhysRevD.105.073007_20251214101928/full.md
+2025-12-14 10:19:29,184 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/7853db57-1258-489b-a7ee-6865ad8c3e70.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmpde8oxyrg/result.zip
+2025-12-14 10:19:29,555 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/PhysRevD.107.033004_20251214101929/full.md from MinerU results
+2025-12-14 10:19:29,556 - INFO - Batch processing complete for PhysRevD.107.033004.pdf. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/PhysRevD.107.033004_20251214101929/full.md
+2025-12-14 10:19:29,556 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/27959b21-f3ff-4080-a0c1-43e498999639.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmpwot8x1an/result.zip
+2025-12-14 10:19:29,843 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/PhysRevD.107.033008_20251214101929/full.md from MinerU results
+2025-12-14 10:19:29,844 - INFO - Batch processing complete for PhysRevD.107.033008.pdf. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/PhysRevD.107.033008_20251214101929/full.md
+2025-12-14 10:19:37,069 - INFO - 知识库已收录 full.md 的 42 个切片
+2025-12-14 10:19:41,874 - INFO - 知识库已收录 full.md 的 66 个切片
+2025-12-14 10:19:45,952 - INFO - 知识库已收录 full.md 的 80 个切片
+2025-12-14 10:19:51,656 - INFO - 知识库已收录 full.md 的 95 个切片
+2025-12-14 10:19:57,291 - INFO - 知识库已收录 full.md 的 108 个切片
+2025-12-14 10:19:57,291 - INFO - 知识库配置已更新：/Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/kb_config.json
+2025-12-14 10:22:34,896 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:22:35,014 - INFO - MinerU 开始解析 1 个 PDF URL
+2025-12-14 10:22:35,014 - INFO - Submitting batch URL processing for 1 URLs
+2025-12-14 10:22:35,205 - INFO - Batch ID: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:22:35,205 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:22:35,331 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:22:35,332 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:22:40,337 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:22:40,458 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:22:40,458 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:22:45,463 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:22:45,571 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:22:45,571 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:22:50,576 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:22:50,693 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:22:50,693 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:22:55,694 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:22:55,823 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:22:55,824 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:00,826 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:00,938 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:00,938 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:05,943 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:06,061 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:06,061 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:11,066 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:11,176 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:11,176 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:16,177 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:16,294 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:16,294 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:21,300 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:21,409 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:21,410 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:26,415 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:26,531 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:26,532 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:31,537 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:31,655 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:31,656 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:36,658 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:36,772 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:36,772 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:41,778 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:41,891 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:41,892 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:46,897 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:47,028 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:47,029 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:52,034 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:52,141 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:52,142 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:23:57,143 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:23:57,253 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:23:57,253 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:02,254 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:02,354 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:02,355 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:07,360 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:07,478 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:07,479 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:12,484 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:12,623 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:12,623 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:17,628 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:17,742 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:17,742 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:22,747 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:22,856 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:22,856 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:27,861 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:27,981 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:27,981 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'pending', 'err_msg': ''}]}
+2025-12-14 10:24:32,986 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:33,090 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:33,090 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'running', 'err_msg': '', 'extract_progress': {'extracted_pages': 4, 'total_pages': 6, 'start_time': '2025-12-14 10:24:28'}}]}
+2025-12-14 10:24:38,095 - INFO - Getting batch results for batch_id: 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b
+2025-12-14 10:24:38,210 - INFO - Batch 75c059e5-0aaf-43ec-8ef2-fceaf1fa774b status: None
+2025-12-14 10:24:38,210 - DEBUG - Batch data: {'batch_id': '75c059e5-0aaf-43ec-8ef2-fceaf1fa774b', 'extract_result': [{'data_id': '2510', 'file_name': '2510.23348', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-12-14/48c602e0-41cc-44da-9b2e-86d061e61409.zip'}]}
+2025-12-14 10:24:38,212 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-12-14/48c602e0-41cc-44da-9b2e-86d061e61409.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmp5h7ddk9h/result.zip
+2025-12-14 10:24:38,595 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/2510_20251214102438/full.md from MinerU results
+2025-12-14 10:24:38,595 - INFO - Downloading file from https://arxiv.org/pdf/2510.23348 to /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/2510_20251214102438/2510_20251214102438.pdf
+2025-12-14 10:24:40,043 - INFO - URL batch processing complete for 2510.23348. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/2510_20251214102438/full.md
+2025-12-14 10:24:43,199 - INFO - 知识库已收录 full.md 的 47 个切片
+2025-12-14 10:24:43,199 - INFO - 知识库配置已更新：/Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/kb_config.json
+2025-12-14 10:26:40,729 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:26:40,862 - INFO - MinerU 开始解析 1 个本地 PDF
+2025-12-14 10:26:40,862 - INFO - Requesting batch upload URLs for 1 files
+2025-12-14 10:26:40,989 - INFO - Batch ID: b2a7b0ee-1b18-4d08-959b-66be96fce6c9, received 1 upload URLs
+2025-12-14 10:26:40,989 - INFO - Uploading file 1/1: files/kb_store/newly-added-pdf/2510.22181v1.pdf
+2025-12-14 10:26:41,125 - INFO - Successfully uploaded files/kb_store/newly-added-pdf/2510.22181v1.pdf
+2025-12-14 10:26:41,125 - INFO - Getting batch results for batch_id: b2a7b0ee-1b18-4d08-959b-66be96fce6c9
+2025-12-14 10:26:41,231 - INFO - Batch b2a7b0ee-1b18-4d08-959b-66be96fce6c9 status: None
+2025-12-14 10:26:41,231 - DEBUG - Batch data: {'batch_id': 'b2a7b0ee-1b18-4d08-959b-66be96fce6c9', 'extract_result': [{'data_id': '2510.22181v1', 'file_name': '2510.22181v1.pdf', 'state': 'waiting-file', 'err_msg': ''}]}
+2025-12-14 10:26:46,236 - INFO - Getting batch results for batch_id: b2a7b0ee-1b18-4d08-959b-66be96fce6c9
+2025-12-14 10:26:46,358 - INFO - Batch b2a7b0ee-1b18-4d08-959b-66be96fce6c9 status: None
+2025-12-14 10:26:46,358 - DEBUG - Batch data: {'batch_id': 'b2a7b0ee-1b18-4d08-959b-66be96fce6c9', 'extract_result': [{'data_id': '2510.22181v1', 'file_name': '2510.22181v1.pdf', 'state': 'done', 'err_msg': '', 'full_zip_url': 'https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/ef4a994c-7908-44c1-aea5-c0efdbb3ed59.zip'}]}
+2025-12-14 10:26:46,360 - INFO - Downloading file from https://cdn-mineru.openxlab.org.cn/pdf/2025-11-22/ef4a994c-7908-44c1-aea5-c0efdbb3ed59.zip to /var/folders/_7/wlwq7pgj1815rs42br1b3pv80000gn/T/tmpk54pfuw7/result.zip
+2025-12-14 10:26:46,725 - INFO - Selected markdown file /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/2510.22181v1_20251214102646/full.md from MinerU results
+2025-12-14 10:26:46,726 - INFO - Batch processing complete for 2510.22181v1.pdf. Markdown: /Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/sources/2510.22181v1_20251214102646/full.md
+2025-12-14 10:26:51,087 - INFO - 知识库已收录 full.md 的 49 个切片
+2025-12-14 10:26:51,087 - INFO - 知识库配置已更新：/Users/zhangjiabao/Project/LLM_Dev/PDF2KB/files/kb_store/kb_config.json
+2025-12-14 10:30:29,535 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:36:01,216 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:36:12,955 - INFO - DeepSeek API用量: prompt_tokens=1043, completion_tokens=281, total_tokens=1324, 估算价格=¥0.0029
+2025-12-14 10:36:12,957 - INFO - Answer saved to answers/LFQM.md
+2025-12-14 10:37:33,695 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:37:54,083 - INFO - DeepSeek API用量: prompt_tokens=1226, completion_tokens=526, total_tokens=1752, 估算价格=¥0.0040
+2025-12-14 10:37:54,085 - INFO - Answer saved to answers/LFQM.md
+2025-12-14 10:51:28,027 - INFO - Starting PDF2KB CLI process
+2025-12-14 10:51:28,028 - INFO - Starting literature review generation from KB: files/kb_store
+2025-12-14 10:51:28,408 - INFO - 发现 6 个候选主题
+2025-12-14 10:51:36,481 - INFO - DeepSeek API用量: prompt_tokens=1073, completion_tokens=203, total_tokens=1276, 估算价格=¥0.0028
+2025-12-14 10:51:47,528 - INFO - DeepSeek API用量: prompt_tokens=1005, completion_tokens=278, total_tokens=1283, 估算价格=¥0.0028
+2025-12-14 10:51:56,597 - INFO - DeepSeek API用量: prompt_tokens=804, completion_tokens=247, total_tokens=1051, 估算价格=¥0.0023
+2025-12-14 10:52:04,459 - INFO - DeepSeek API用量: prompt_tokens=1088, completion_tokens=190, total_tokens=1278, 估算价格=¥0.0027
+2025-12-14 10:52:13,831 - INFO - DeepSeek API用量: prompt_tokens=885, completion_tokens=238, total_tokens=1123, 估算价格=¥0.0025
+2025-12-14 10:52:18,896 - INFO - DeepSeek API用量: prompt_tokens=1263, completion_tokens=118, total_tokens=1381, 估算价格=¥0.0029
+2025-12-14 10:53:15,641 - INFO - DeepSeek API用量: prompt_tokens=1397, completion_tokens=1648, total_tokens=3045, 估算价格=¥0.0077
+2025-12-14 10:54:19,196 - INFO - DeepSeek API用量: prompt_tokens=5131, completion_tokens=1920, total_tokens=7051, 估算价格=¥0.0160
+2025-12-14 10:54:30,804 - INFO - Review saved to files/test_kb/reviews/review.md
+2025-12-14 10:54:30,804 - INFO - Review generation completed
