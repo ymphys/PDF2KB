@@ -1,0 +1,7 @@
+"""
+Configuration helpers for PDF2KB.
+"""
+
+from .settings import Settings, get_settings  # noqa: F401
+
+__all__ = ["Settings", "get_settings"]

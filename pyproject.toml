@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2kb"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.7.1",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "chromadb>=0.5.5",
+    "scikit-learn>=1.5.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.3",
+]
+embeddings = [
+    "sentence-transformers>=3.0.1",
+]
+
+[project.scripts]
+pdf2kb = "pdf2kb.interfaces.cli:main"
+
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+include = ["pdf2kb*"]
+exclude = ["files*"]

@@ -1,0 +1,2 @@
+[console_scripts]
+pdf2kb = pdf2kb.interfaces.cli:main
